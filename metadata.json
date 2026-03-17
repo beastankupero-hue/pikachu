@@ -1,0 +1,5 @@
+{
+  "name": "LearnArena",
+  "description": "A gamified education web app for Indian teenagers using Gemini AI and Supabase.",
+  "requestFramePermissions": []
+}
